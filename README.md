@@ -24,5 +24,5 @@ Land a remote role in Cloud Engineering or Web3 development within 6 months.
 Hausa (native) · English · Arabic
 
 ## 📫 Connect
-- LinkedIn: _coming soon_
-- X (Twitter): _coming soon_# my-learning-journey
+- LinkedIn: _https://www.linkedin.com/in/muhammad-ibrahim-6a3a76303?utm_source=share_via&utm_content=profile&utm_medium=member_android_
+- X (Twitter): _https://x.com/MUHAMMA45772210_# my-learning-journey
