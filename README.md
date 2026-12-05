@@ -1,1 +1,28 @@
-# my-learning-journey
+# My Learning Journey 🚀
+
+Hi, I'm **Muhammad Ibrahim** from Dandume, Katsina State, Nigeria.
+
+I'm an aspiring **Cloud Engineer** and **Web3 Developer**. This repository documents my journey of learning cloud computing, blockchain technology and smart contract development, step by step and in public.
+
+## 🎯 Goal
+Land a remote role in Cloud Engineering or Web3 development within 6 months.
+
+## 🛠️ What I'm Learning
+- **Cloud:** Linux, Git, AWS (EC2, S3, IAM), Docker, CI/CD with GitHub Actions, Terraform
+- **Web3:** Blockchain fundamentals, Ethereum, Solidity, smart contracts, dApps
+
+## 🗺️ Roadmap
+- [ ] Phase 1: Foundations (Linux, Git, GitHub, Networking basics)
+- [ ] Phase 2: Cloud (AWS, Docker, CI/CD)
+- [ ] Phase 3: Web3 (Solidity, smart contracts, dApps)
+- [ ] Phase 4: Portfolio, networking & job applications
+
+## 📅 Progress Log
+- **Day 1:** Created my GitHub account and this repository.
+
+## 🗣️ Languages
+Hausa (native) · English · Arabic
+
+## 📫 Connect
+- LinkedIn: _coming soon_
+- X (Twitter): _coming soon_# my-learning-journey
