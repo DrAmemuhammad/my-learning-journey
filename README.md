@@ -21,7 +21,7 @@ Land a remote role in Cloud Engineering or Web3 development within 6 months.
 - **Day 1:** Created my GitHub account and this repository.
 - **Day 2:** Learned basic Linux commands.
 - **Day 3:** Learned Git basics(clone, add, commit, push).
-
+- **Day 5:** Linux permissions, nano, grep, networking basics.
 ## 🗣️ Languages
 Hausa (native) · English · Arabic
 
