@@ -22,7 +22,18 @@ Land a remote role in Cloud Engineering or Web3 development within 6 months.
 - **Day 2:** Learned basic Linux commands.
 - **Day 3:** Learned Git basics(clone, add, commit, push).
 - **Day 4:** Pushed my first commit to GitHub using a token.
-- **Day 5:** Linux permissions, nano, grep, networking basics.
+# **Day 5:** Notes
+
+## Linux
+- `chmod +x file` gives a file permission to execute (run).
+- `>` overwrites a file's content, while `>>` appends to the end without deleting what is already there.
+- I wrote my first script, `hello.sh`, and it printed "Hello Cloud".
+- `grep` searches for a word inside a file.
+
+## Networking
+- **DNS** translates a domain name like google.com into an IP address (google.com became 142.251.30.138 in my ping test).
+- **Port 443** is the port for HTTPS, encrypted communication between a browser and a website. Port 80 is HTTP and port 22 is SSH.
+- `ping -c 3 google.com` showed 0% packet loss, and `curl -I https://google.com` returned HTTP 301 (redirect).
 ## 🗣️ Languages
 Hausa (native) · English · Arabic
 
